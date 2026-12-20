@@ -1,0 +1,7 @@
+{
+  "version": "0.0.5",
+  "date": "2026-12-20 21:33:28+0000",
+  "runtime_(seconds)": 185.5,
+  "n_timesteps": 1600,
+  "setup": "https://github.com/AstroBenchmarks/Philips-MacBook-Pro/tree/main/adirondax/orszag-tang"
+}

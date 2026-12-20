@@ -1,0 +1,7 @@
+{
+  "version": "894591c",
+  "date": "2026-12-20 21:30:15+0000",
+  "runtime_(seconds)": 93.8,
+  "n_timesteps": 1543,
+  "setup": "https://github.com/AstroBenchmarks/Philips-MacBook-Pro/tree/main/idealmhd/orszag-tang"
+}

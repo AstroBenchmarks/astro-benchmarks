@@ -1,0 +1,11 @@
+{
+    "machine": "Philips-MacBook-Pro",
+    "arch": "arm64",
+    "cpu": "Apple M5 Pro",
+    "gpu": "none",
+    "num_cpu": "15",
+    "num_gpu": "0",
+    "num_node": "1",
+    "os": "Darwin 27.2.0",
+    "ram": "25769803776"
+}
